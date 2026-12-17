@@ -4,7 +4,7 @@ Unidade: Linguagens de Programação – Agrupamento de Escolas de Vale d'Este
 ## Grupo
 | Aluno  | Nº | Username GitHub | Módulo / Branch                    |
 |--------|----|-----------------|------------------------------------|
-| Sérgio | 23 | @sergiodef265    Leitores (feature/modulo-a)        |
+| Sérgio | 23 | @sergiodef265     | Leitores (feature/modulo-a)        |
 | Daniel | 05 | @DanielPereira142009          | Livros (feature/modulo-b)          |
 | Nome 3 | 00 | @user3          | Empréstimos (feature/modulo-c)     |
 
